@@ -1,0 +1,632 @@
+
+/* =====================================
+   CONFIGURACIÓN GENERAL
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #020817;
+    color: #ffffff;
+    overflow-x: hidden;
+}
+
+
+/* =====================================
+   BARRA SUPERIOR
+===================================== */
+
+.header {
+    height: 90px;
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 48px;
+
+    background: #050d1d;
+
+    border-bottom: 1px solid
+        rgba(140, 170, 220, 0.22);
+
+    position: relative;
+    z-index: 100;
+}
+
+
+/* LOGO Y NOMBRE */
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+
+    text-decoration: none;
+    color: white;
+
+    flex-shrink: 0;
+}
+
+.brand img {
+    width: 50px;
+    height: 50px;
+
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.brand span {
+    font-size: 27px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+
+/* =====================================
+   NAVEGACIÓN
+===================================== */
+
+.navigation {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 55px;
+
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+
+    height: 100%;
+}
+
+.navigation a {
+    height: 100%;
+
+    display: flex;
+    align-items: center;
+
+    position: relative;
+
+    text-decoration: none;
+    color: #aeb6c6;
+
+    font-size: 17px;
+    font-weight: 700;
+
+    white-space: nowrap;
+
+    transition: color .3s ease;
+}
+
+.navigation a:hover,
+.navigation a.active {
+    color: #ffffff;
+}
+
+.navigation a.active::after {
+    content: "";
+
+    position: absolute;
+
+    bottom: 15px;
+    left: -12px;
+
+    width: calc(100% + 24px);
+    height: 6px;
+
+    background: #087cff;
+    border-radius: 10px;
+
+    box-shadow:
+        0 0 12px rgba(0, 115, 255, .65);
+}
+
+
+/* =====================================
+   IDIOMA
+===================================== */
+
+.language {
+    margin-left: auto;
+    margin-right: 30px;
+
+    color: #d6deeb;
+
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 2px;
+
+    white-space: nowrap;
+}
+
+.separator {
+    width: 1px;
+    height: 30px;
+
+    background: rgba(255,255,255,.45);
+}
+
+
+/* =====================================
+   MENÚ HAMBURGUESA
+===================================== */
+
+#menu-toggle {
+    display: none;
+}
+
+.hamburger {
+    display: flex;
+    flex-direction: column;
+
+    gap: 7px;
+
+    margin-left: 32px;
+
+    cursor: pointer;
+}
+
+.hamburger span {
+    display: block;
+
+    width: 28px;
+    height: 2px;
+
+    background: #ffffff;
+    border-radius: 5px;
+
+    transition: .3s;
+}
+
+
+/* =====================================
+   PANTALLA DE INICIO
+===================================== */
+
+.hero {
+    position: relative;
+
+    width: 100%;
+    height: calc(100vh - 90px);
+    min-height: 550px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+
+    isolation: isolate;
+
+    background:
+        radial-gradient(
+            ellipse at center,
+            #06142d 0%,
+            #020817 65%,
+            #01040c 100%
+        );
+}
+
+
+/* =====================================
+   FONDO DE ONDAS
+===================================== */
+
+.waves {
+    position: absolute;
+    inset: 0;
+
+    z-index: -1;
+    overflow: hidden;
+}
+
+.waves svg {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+}
+
+
+/* =====================================
+   ESTRELLAS
+===================================== */
+
+.stars {
+    position: absolute;
+    inset: 0;
+
+    pointer-events: none;
+}
+
+.star {
+    position: absolute;
+
+    color: #087cff;
+
+    text-shadow:
+        0 0 8px #087cff,
+        0 0 18px #087cff;
+
+    animation: twinkle 3s ease-in-out infinite alternate;
+}
+
+.s1 {
+    top: 16%;
+    right: 18%;
+    font-size: 15px;
+}
+
+.s2 {
+    top: 23%;
+    right: 12%;
+    font-size: 32px;
+}
+
+.s3 {
+    top: 37%;
+    left: 11%;
+    font-size: 26px;
+}
+
+.s4 {
+    top: 32%;
+    right: 27%;
+    font-size: 12px;
+}
+
+.s5 {
+    bottom: 30%;
+    left: 10%;
+    font-size: 25px;
+}
+
+.s6 {
+    bottom: 19%;
+    left: 6%;
+    font-size: 14px;
+}
+
+.s7 {
+    bottom: 27%;
+    right: 20%;
+    font-size: 14px;
+}
+
+.s8 {
+    top: 45%;
+    right: 7%;
+    font-size: 12px;
+}
+
+.s9 {
+    bottom: 15%;
+    left: 30%;
+    font-size: 13px;
+}
+
+@keyframes twinkle {
+
+    from {
+        opacity: .35;
+        transform: scale(.8);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1.15);
+    }
+
+}
+
+
+/* =====================================
+   TEXTO CENTRAL
+===================================== */
+
+.welcome {
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.welcome h1 {
+    font-size: clamp(55px, 8.5vw, 135px);
+
+    font-weight: 900;
+    font-style: italic;
+
+    letter-spacing: 1px;
+
+    text-align: center;
+    white-space: nowrap;
+
+    color: #ffffff;
+
+    text-shadow:
+        0 0 15px rgba(255,255,255,.12),
+        0 0 35px rgba(0,100,255,.16);
+}
+
+
+/* =====================================
+   LÍNEAS Y ESTRELLA CENTRAL
+===================================== */
+
+.decoration {
+    width: min(850px, 75%);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 35px;
+
+    margin-top: 26px;
+}
+
+.line {
+    flex: 1;
+
+    height: 3px;
+
+    border-radius: 10px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            #ffffff
+        );
+
+    box-shadow:
+        0 0 8px rgba(255,255,255,.35);
+}
+
+.line:last-child {
+    background:
+        linear-gradient(
+            90deg,
+            #ffffff,
+            transparent
+        );
+}
+
+.main-star {
+    color: #ffffff;
+
+    font-size: 55px;
+    line-height: 1;
+
+    text-shadow:
+        0 0 12px rgba(255,255,255,.3);
+}
+
+
+/* =====================================
+   APARTADOS SECUNDARIOS
+===================================== */
+
+.other-section {
+    min-height: 420px;
+
+    padding: 100px 8%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    background: #050d1d;
+
+    border-top: 1px solid
+        rgba(0, 115, 255, .2);
+}
+
+.other-section h2 {
+    font-size: 34px;
+    margin-bottom: 25px;
+}
+
+.other-section p {
+    color: #aebbd0;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+
+/* =====================================
+   PIE DE PÁGINA
+===================================== */
+
+footer {
+    padding: 25px;
+
+    background: #020817;
+
+    color: #8491a8;
+    text-align: center;
+
+    font-size: 13px;
+}
+
+
+/* =====================================
+   TABLET
+===================================== */
+
+@media (max-width: 1150px) {
+
+    .header {
+        padding: 0 25px;
+    }
+
+    .brand {
+        gap: 12px;
+    }
+
+    .brand span {
+        font-size: 20px;
+    }
+
+    .navigation {
+        gap: 25px;
+    }
+
+    .navigation a {
+        font-size: 13px;
+    }
+
+}
+
+
+/* =====================================
+   CELULARES
+===================================== */
+
+@media (max-width: 850px) {
+
+    .header {
+        height: 75px;
+    }
+
+    .brand img {
+        width: 43px;
+        height: 43px;
+    }
+
+    .brand span {
+        font-size: 18px;
+    }
+
+    .language {
+        font-size: 13px;
+        margin-right: 15px;
+    }
+
+    .separator {
+        height: 25px;
+    }
+
+    .hamburger {
+        margin-left: 18px;
+    }
+
+    .navigation {
+        display: none;
+
+        position: absolute;
+
+        top: 75px;
+        left: 0;
+
+        width: 100%;
+        height: auto;
+
+        padding: 25px;
+
+        transform: none;
+
+        background: #050d1d;
+
+        flex-direction: column;
+        align-items: center;
+
+        gap: 25px;
+
+        border-bottom: 1px solid #087cff;
+    }
+
+    #menu-toggle:checked ~ .navigation {
+        display: flex;
+    }
+
+    .navigation a {
+        height: 35px;
+        font-size: 15px;
+    }
+
+    .navigation a.active::after {
+        bottom: -5px;
+    }
+
+    .hero {
+        height: calc(100vh - 75px);
+        min-height: 480px;
+    }
+
+}
+
+
+/* =====================================
+   PANTALLAS PEQUEÑAS
+===================================== */
+
+@media (max-width: 500px) {
+
+    .header {
+        padding: 0 15px;
+    }
+
+    .brand {
+        gap: 9px;
+    }
+
+    .brand span {
+        font-size: 15px;
+    }
+
+    .language {
+        font-size: 11px;
+        letter-spacing: 1px;
+        margin-right: 10px;
+    }
+
+    .hamburger {
+        margin-left: 12px;
+    }
+
+    .hamburger span {
+        width: 23px;
+    }
+
+    .welcome h1 {
+        font-size: 11vw;
+    }
+
+    .decoration {
+        width: 90%;
+        gap: 15px;
+        margin-top: 22px;
+    }
+
+    .main-star {
+        font-size: 38px;
+    }
+
+    .hero {
+        min-height: 430px;
+    }
+
+}

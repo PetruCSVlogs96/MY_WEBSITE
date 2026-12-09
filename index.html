@@ -1,0 +1,279 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MY WEBSITE</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         BARRA DE NAVEGACIÓN
+    ========================== -->
+
+    <header class="header">
+
+        <!-- LOGO Y NOMBRE -->
+        <a href="#inicio" class="brand">
+            <img src="assets/logo.png" alt="Mi logo">
+            <span>MY WEBSITE</span>
+        </a>
+
+        <!-- CONTROL DEL MENÚ MÓVIL -->
+        <input type="checkbox" id="menu-toggle">
+
+        <label for="menu-toggle" class="hamburger"
+               aria-label="Abrir menú">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+
+        <!-- APARTADOS -->
+        <nav class="navigation">
+
+            <a href="#inicio" class="active">INICIO</a>
+
+            <a href="#redes">REDES SOCIALES</a>
+
+            <a href="#reciente">LO RECIENTE</a>
+
+            <a href="#acerca">ACERCA DE</a>
+
+        </nav>
+
+        <!-- IDIOMAS -->
+        <div class="language">
+            ES / EN
+        </div>
+
+        <!-- SEPARADOR -->
+        <div class="separator"></div>
+
+    </header>
+
+
+    <!-- =========================
+         INICIO
+    ========================== -->
+
+    <main>
+
+        <section class="hero" id="inicio">
+
+            <!-- FONDO Y ONDAS -->
+            <div class="waves">
+
+                <svg viewBox="0 0 1672 851"
+                     preserveAspectRatio="xMidYMid slice"
+                     xmlns="http://www.w3.org/2000/svg">
+
+                    <defs>
+
+                        <linearGradient id="waveTop"
+                            x1="0" y1="0" x2="1" y2="1">
+
+                            <stop offset="0%" stop-color="#00102b"/>
+                            <stop offset="45%" stop-color="#003dba"/>
+                            <stop offset="70%" stop-color="#087dff"/>
+                            <stop offset="100%" stop-color="#00132f"/>
+
+                        </linearGradient>
+
+                        <linearGradient id="waveBottom"
+                            x1="0" y1="0" x2="1" y2="1">
+
+                            <stop offset="0%" stop-color="#00132f"/>
+                            <stop offset="45%" stop-color="#0042ba"/>
+                            <stop offset="75%" stop-color="#087dff"/>
+                            <stop offset="100%" stop-color="#00112d"/>
+
+                        </linearGradient>
+
+                        <filter id="blueGlow"
+                            x="-30%" y="-30%"
+                            width="160%" height="160%">
+
+                            <feGaussianBlur stdDeviation="8"
+                                result="blur"/>
+
+                            <feMerge>
+                                <feMergeNode in="blur"/>
+                                <feMergeNode in="SourceGraphic"/>
+                            </feMerge>
+
+                        </filter>
+
+                    </defs>
+
+                    <!-- ONDAS SUPERIORES -->
+
+                    <path
+                        d="M -150,-80
+                           L 950,-80
+                           C 850,50 730,110 550,145
+                           C 340,190 170,165 -30,355
+                           L -150,430 Z"
+                        fill="url(#waveTop)"
+                        opacity=".88"/>
+
+                    <path
+                        d="M -70,360
+                           C 100,145 240,190 440,135
+                           C 610,100 690,80 825,-20"
+                        fill="none"
+                        stroke="#087dff"
+                        stroke-width="5"
+                        filter="url(#blueGlow)"/>
+
+                    <path
+                        d="M -70,360
+                           C 100,145 240,190 440,135
+                           C 610,100 690,80 825,-20"
+                        fill="none"
+                        stroke="#a6eaff"
+                        stroke-width="2.5"/>
+
+                    <!-- ONDA SUPERIOR OSCURA -->
+
+                    <path
+                        d="M -120,20
+                           C 180,170 300,95 470,35
+                           C 570,0 650,-35 740,-90
+                           L -120,-90 Z"
+                        fill="#020b20"
+                        opacity=".75"/>
+
+                    <!-- ONDAS INFERIORES -->
+
+                    <path
+                        d="M 530,900
+                           C 700,720 850,690 1060,670
+                           C 1290,645 1430,620 1690,410
+                           L 1690,950 L 530,950 Z"
+                        fill="url(#waveBottom)"/>
+
+                    <path
+                        d="M 670,900
+                           C 830,750 920,715 1120,690
+                           C 1350,660 1510,620 1690,440"
+                        fill="none"
+                        stroke="#087dff"
+                        stroke-width="5"
+                        filter="url(#blueGlow)"/>
+
+                    <path
+                        d="M 670,900
+                           C 830,750 920,715 1120,690
+                           C 1350,660 1510,620 1690,440"
+                        fill="none"
+                        stroke="#a6eaff"
+                        stroke-width="2.5"/>
+
+                    <!-- ÚLTIMA ONDA INFERIOR -->
+
+                    <path
+                        d="M 880,950
+                           C 1050,790 1210,800 1400,755
+                           C 1540,720 1630,680 1690,620
+                           L 1690,950 Z"
+                        fill="#061b49"
+                        opacity=".85"/>
+
+                </svg>
+
+            </div>
+
+
+            <!-- ESTRELLAS -->
+
+            <div class="stars">
+
+                <span class="star s1">✦</span>
+                <span class="star s2">✦</span>
+                <span class="star s3">✦</span>
+                <span class="star s4">✦</span>
+                <span class="star s5">✦</span>
+                <span class="star s6">✦</span>
+                <span class="star s7">✦</span>
+                <span class="star s8">✦</span>
+                <span class="star s9">✦</span>
+
+            </div>
+
+
+            <!-- BIENVENIDA -->
+
+            <div class="welcome">
+
+                <h1>¡BIENVENIDOS!</h1>
+
+                <div class="decoration">
+
+                    <span class="line"></span>
+
+                    <span class="main-star">✦</span>
+
+                    <span class="line"></span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             REDES SOCIALES
+        ========================== -->
+
+        <section class="other-section" id="redes">
+
+            <h2>REDES SOCIALES</h2>
+
+            <p>Encuéntrame en mis redes sociales.</p>
+
+        </section>
+
+
+        <!-- =========================
+             LO RECIENTE
+        ========================== -->
+
+        <section class="other-section" id="reciente">
+
+            <h2>LO RECIENTE</h2>
+
+            <p>Mis últimas novedades y publicaciones.</p>
+
+        </section>
+
+
+        <!-- =========================
+             ACERCA DE
+        ========================== -->
+
+        <section class="other-section" id="acerca">
+
+            <h2>ACERCA DE</h2>
+
+            <p>Conoce más acerca de mi website.</p>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+
+    <footer>
+        © 2026 MY WEBSITE
+    </footer>
+
+</body>
+</html>
